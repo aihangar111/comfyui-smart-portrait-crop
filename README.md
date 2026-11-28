@@ -274,4 +274,4 @@ Thank you to the ComfyUI community for the inspiration and support!
 
 ## Credits
 
-Built by Ai.Hangar and Claude (Anthropic) and tested on real aerial refueling footage.
+Built by Ai.Hangar and Claude (Anthropic) and tested on ComfyUi generated/animated aerial refueling footage.
